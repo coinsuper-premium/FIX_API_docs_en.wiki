@@ -415,7 +415,7 @@ Upon failures due to various reasons, values shall be obtained from the response
 | order has execute  | The order has been completed     |
 
 -------------------- -----------------------------------
-####3. Query Type
+#### 3. Query Type
 
 ##### **3.1 Queries into Unfinished Orders**
 
