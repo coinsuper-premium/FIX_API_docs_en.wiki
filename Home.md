@@ -19,7 +19,7 @@ Update log
 
 #### **API Access Address**
 
--   API access address: api-fix-premium.coinsuper.com
+-   API access address: api-fix.premium.coinsuper.com
 -   API access portal: 1443
 -   API access protocol: TCP(SSL)
 
